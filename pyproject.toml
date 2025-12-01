@@ -1,7 +1,13 @@
 [project]
-name = "cl04"
+name = "cashlog"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "pytest>=9.0.1",
+    "pytest-cov>=7.0.0",
+    "rich>=14.2.0",
+    "sqlalchemy>=2.0.44",
+    "typer>=0.20.0",
+]
